@@ -1,0 +1,37 @@
+# USDC Core-inspired universe — low-cap budget
+# 10-market universe (Pendle PT-collateralised markets excluded per paper)
+universe: core
+asset: USDC
+
+budget: 100000   # 100 thousand USDC
+r_external: 0.0
+u_star: 0.9
+k_d: 4
+x_min: 0
+x_max: budget
+start_date: "2026-01-01"
+end_date: "2026-04-01"
+apy_days_per_year: 365
+smoothing_window_days: 1
+
+markets:
+  - id: "4f598145-0188-44dc-9e18-38a2817020a1"
+    name: "USDC/cbBTC"
+  - id: "7ce50eac-4df6-440c-a374-a446e483669c"
+    name: "USDC/WBTC"
+  - id: "c9916204-db88-4ac0-999f-0bba63957dc4"
+    name: "USDC/wstETH"
+  - id: "5d492ce2-295a-47ac-bf20-843a2fa0bb49"
+    name: "USDC/AA_FalconXUSDC"
+  - id: "2802d9a9-29b7-4202-8f40-38a44a395d4b"
+    name: "USDC/siUSD"
+  - id: "acaff9b4-7cbc-4251-9027-473a7ef9004d"
+    name: "USDC/stcUSD"
+  - id: "7f9975ae-6f3c-4fa6-8f47-96bc9c88418b"
+    name: "USDC/LBTC"
+  - id: "f9973074-bebd-47c9-9f4f-69d681d888ec"
+    name: "USDC/weETH"
+  - id: "7e34b818-199b-4cdf-b789-a89bedd288ac"
+    name: "USDC/tBTC"
+  - id: "60e7a954-0057-43e9-a190-f7ed73eeab4b"
+    name: "USDC/syrupUSDC"

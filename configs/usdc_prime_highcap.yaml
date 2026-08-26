@@ -1,0 +1,23 @@
+# USDC Prime-inspired universe — high-cap budget
+# 3-market universe: USDC/cbBTC, USDC/WBTC, USDC/wstETH
+universe: prime
+asset: USDC
+
+budget: 100000000   # 100 million USDC
+r_external: 0.0
+u_star: 0.9
+k_d: 4
+x_min: 0
+x_max: budget
+start_date: "2026-01-01"
+end_date: "2026-04-01"
+apy_days_per_year: 365
+smoothing_window_days: 1
+
+markets:
+  - id: "4f598145-0188-44dc-9e18-38a2817020a1"
+    name: "USDC/cbBTC"
+  - id: "7ce50eac-4df6-440c-a374-a446e483669c"
+    name: "USDC/WBTC"
+  - id: "c9916204-db88-4ac0-999f-0bba63957dc4"
+    name: "USDC/wstETH"

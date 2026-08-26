@@ -1,0 +1,4 @@
+method,apy_pct,x0,x1,x2,x3,x4,x5
+Single-start SLSQP (paper),3.0,161.7,24.8,32.7,21.8,24.8,34.2
+Multi-start SLSQP (paper),4.3,0.0,56.6,63.8,54.9,57.1,67.6
+Closed-form (paper),4.6,0.0,83.6,23.6,81.9,84.2,26.6

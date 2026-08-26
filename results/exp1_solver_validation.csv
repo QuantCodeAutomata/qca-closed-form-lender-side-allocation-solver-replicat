@@ -1,0 +1,5 @@
+experiment,budget,r_external,cf_objective,slsqp_objective,relative_gap,budget_satisfied,kkt_consistent,x0,lambda_star
+Linear Solver,500000,0.03,19826.78014187813,19620.337152987522,0.01052188794111392,True,True,48548.354284444125,0.03
+Linear Solver (high r_ext saturated),500000,0.99,495000.0,,,True,True,500000.0,0.99
+Kinked Solver,500000,0.03,26829.265584434368,26728.205954838555,0.0037810105835973024,True,True,140289.12228405755,0.03
+Adaptive Solver,500000,0.03,17803.54123093646,,,True,True,73565.01069680916,0.03

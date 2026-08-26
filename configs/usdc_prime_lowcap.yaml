@@ -1,0 +1,35 @@
+# USDC Prime-inspired universe — low-cap budget
+# 3-market universe: USDC/cbBTC, USDC/WBTC, USDC/wstETH
+universe: prime
+asset: USDC
+
+# Budget in USDC units
+budget: 100000
+
+# External fixed yield (annualised decimal; 0.0 = conservative baseline)
+r_external: 0.0
+
+# Morpho adaptive model constants (paper-specified)
+u_star: 0.9
+k_d: 4
+
+# Allocation bounds (paper does not specify; using [0, budget] as default)
+x_min: 0
+x_max: budget  # resolved at runtime
+
+# Backtest period
+start_date: "2026-01-01"
+end_date: "2026-04-01"
+
+# Performance accounting
+apy_days_per_year: 365
+smoothing_window_days: 1  # trailing one-day moving average
+
+# Markets (IDs from paper)
+markets:
+  - id: "4f598145-0188-44dc-9e18-38a2817020a1"
+    name: "USDC/cbBTC"
+  - id: "7ce50eac-4df6-440c-a374-a446e483669c"
+    name: "USDC/WBTC"
+  - id: "c9916204-db88-4ac0-999f-0bba63957dc4"
+    name: "USDC/wstETH"
